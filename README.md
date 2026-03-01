@@ -1,16 +1,33 @@
-# React + Vite
+# Portfolio AI (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Multi-page portfolio application built with React.
 
-Currently, two official plugins are available:
+## Features
+- GitHub API integration (live repo list + repo details)
+- AI chatbot (calls Cloudflare Worker endpoint)
+- Contact form (saves submissions to Supabase)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Setup
 
-## React Compiler
+### Install
+npm install
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+### Create .env file
+Create a .env file in the project root with:
 
-## Expanding the ESLint configuration
+VITE_GITHUB_USERNAME=your_github_username
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+VITE_AI_ENDPOINT_URL=your_worker_url/chat
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Run
+npm run dev
+
+## Supabase
+Table name: contact_requests
+
+Required columns:
+- name (text)
+- email (text)
+- message (text)
+- created_at (timestamp, default now)
