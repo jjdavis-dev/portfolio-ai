@@ -3,7 +3,10 @@ import { personalData } from "../data/personalData";
 
 export default function Chat() {
   const [chat, setChat] = useState([
-    { role: "assistant", text: `Hi! I'm ${personalData.name}'s portfolio assistant.` },
+    {
+      role: "assistant",
+      text: `Hi! I'm ${personalData.name}'s portfolio assistant.`,
+    },
   ]);
 
   const [input, setInput] = useState("");
@@ -65,7 +68,11 @@ export default function Chat() {
             onChange={(e) => setInput(e.target.value)}
             placeholder="Ask about skills, background, expertise..."
           />
-          <button type="submit" disabled={loading}>
+          <button
+            type="submit"
+            disabled={loading}
+            className="rounded-md bg-blue-600 px-4 py-2 text-white hover:bg-blue-700 disabled:opacity-50"
+          >
             {loading ? "Thinking..." : "Send"}
           </button>
         </form>

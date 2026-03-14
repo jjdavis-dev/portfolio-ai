@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 export default function RepoCard({ repo }) {
   return (
-    <div className="card">
+    <div className="card shadow-lg">
       <h3>
         <Link to={`/projects/${repo.name}`}>{repo.name}</Link>
       </h3>

@@ -90,3 +90,8 @@ button {
   object-fit: cover;
   margin-bottom: 16px;
 }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

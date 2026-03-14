@@ -48,12 +48,12 @@ export default function Projects() {
         className="profileImage"
       />
 
-      <h1>Projects</h1>
+      <h1 className="mb-4 text-4xl font-bold">Projects</h1>
       <p>
         Live GitHub repos for <strong>{username}</strong>
       </p>
 
-      <div className="grid">
+      <div className="grid gap-4">
         {repos.map((repo) => (
           <RepoCard key={repo.id} repo={repo} />
         ))}

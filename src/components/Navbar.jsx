@@ -2,8 +2,10 @@ import { Link } from "react-router-dom";
 
 export default function Navbar() {
   return (
-    <nav className="navbar">
-      <Link className="brand" to="/">Johnny Davis</Link>
+    <nav className="navbar shadow-md sticky top-0 z-10">
+      <Link className="brand" to="/">
+        Johnny Davis
+      </Link>
 
       <div className="navLinks">
         <Link to="/">Home</Link>

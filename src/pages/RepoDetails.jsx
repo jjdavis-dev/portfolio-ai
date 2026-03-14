@@ -30,7 +30,7 @@ export default function RepoDetails() {
   if (!repo) return <p>Loading repo details...</p>;
 
   return (
-    <div className="card">
+    <div className="card shadow-lg">
       <h1>{repo.name}</h1>
       <p>{repo.description || "No description."}</p>
 

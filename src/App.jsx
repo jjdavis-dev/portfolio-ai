@@ -9,10 +9,10 @@ import Contact from "./pages/Contact";
 
 export default function App() {
   return (
-    <div>
+    <div className="min-h-screen">
       <Navbar />
 
-      <div className="container">
+      <div className="container py-6">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/projects" element={<Projects />} />
